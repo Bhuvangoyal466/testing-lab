@@ -1,0 +1,1 @@
+Some random hello world text just to avoid empty repo and test pull push etc. using the lab.
